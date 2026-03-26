@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>La ciencia e innovación tecnológica</title>
+
+<style>
+
+body{
+    background: radial-gradient(circle at top, #0a0f2c, #020617 70%);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px 0;
+    color: white;
+}
+/* CONTENEDOR FUTURISTA */
+
+.contenedor{
+    background: rgba(0, 0, 40, 0.75);
+    backdrop-filter: blur(12px);
+    width: 80%;
+    margin: auto;
+    padding: 40px;
+    border-radius: 20px;
+
+    box-shadow: 
+    0 0 20px rgba(0,255,255,0.3),
+    0 0 40px rgba(0,255,255,0.2);
+
+    line-height: 1.6;
+}
+.contenedor::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:3px;
+background:linear-gradient(90deg,#00ffff,#38bdf8,#00ffff);
+animation:linea 6s linear infinite;
+}
+
+@keyframes linea{
+0%{transform:translateX(-100%);}
+100%{transform:translateX(100%);}
+}
+/* TITULO */
+
+h2{
+color:#38bdf8;
+text-shadow:0 0 8px #38bdf8;
+}
+
+h3{
+color:#7dd3fc;
+text-shadow:0 0 6px rgba(0,255,255,0.6);
+}
+h1, h2, h3{
+    text-shadow:
+    0 0 10px #00ffff,
+    0 0 20px #00ffff;
+}
+
+/* LINEAS */
+
+hr{
+    border:1px solid rgba(0,255,255,0.3);
+    margin:30px 0;
+}
+
+/* LINKS */
+
+a{
+color:#00ffff;
+text-decoration:none;
+font-weight:bold;
+padding:4px 8px;
+border-radius:6px;
+transition: all 0.3s;
+}
+
+a:hover{
+color:#020617;
+background:#00ffff;
+box-shadow:0 0 10px #00ffff,0 0 20px #00ffff;
+}
+
+/* IMAGENES */
+
+img{
+    margin-top: 15px;
+    border-radius: 12px;
+    max-width: 100%;
+    transition: 0.4s;
+}
+
+img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00ffff;
+}
+/* MENU FUTURISTA */
+
+.menu{
+
+position:sticky;
+top:0;
+
+display:flex;
+justify-content:center;
+gap:40px;
+
+background:rgba(0,10,30,0.9);
+
+padding:15px;
+
+border-bottom:1px solid rgba(0,255,255,0.4);
+
+box-shadow:0 0 20px rgba(0,255,255,0.3);
+
+z-index:1000;
+}
+
+.menu a{
+
+color:#00ffff;
+
+font-weight:bold;
+
+text-decoration:none;
+
+transition:0.3s;
+
+}
+
+.menu a:hover{
+
+color:white;
+
+text-shadow:
+0 0 10px #00ffff,
+0 0 20px #00ffff;
+
+}
+#particulas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+pointer-events:none;
+}
+
+.punto{
+position:absolute;
+width:3px;
+height:3px;
+background:#00ffff;
+border-radius:50%;
+opacity:0.7;
+animation:mover 10s linear infinite;
+}
+
+@keyframes mover{
+0%{transform:translateY(100vh);opacity:0;}
+50%{opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+/* BOTON VOLVER ARRIBA */
+
+.boton-arriba{
+
+position:fixed;
+
+bottom:25px;
+right:25px;
+
+background:#00ffff;
+
+color:#020617;
+
+font-size:22px;
+
+padding:12px 16px;
+
+border-radius:50%;
+
+text-decoration:none;
+
+box-shadow:0 0 15px #00ffff;
+
+transition:0.3s;
+
+}
+
+.boton-arriba:hover{
+
+background:#38bdf8;
+
+box-shadow:
+0 0 20px #00ffff,
+0 0 40px #00ffff;
+
+transform:scale(1.1);
+
+}
+table{
+
+width:100%;
+border-collapse:collapse;
+margin-top:25px;
+
+}
+
+th, td{
+
+border:1px solid rgba(0,255,255,0.4);
+padding:12px;
+text-align:center;
+
+}
+
+th{
+
+background:rgba(0,255,255,0.2);
+color:#00ffff;
+
+}
+
+tr:hover{
+
+background:rgba(0,255,255,0.08);
+
+}
+html{
+scroll-behavior:smooth;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(0,0,50,0.6);
+}
+
+th, td{
+    padding: 12px;
+    border: 1px solid rgba(0,255,255,0.3);
+    text-align: center;
+}
+
+th{
+    background: rgba(0,255,255,0.2);
+    color: #00ffff;
+}
+.menu{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background: rgba(0,10,30,0.9);
+    padding: 15px;
+    box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+
+.menu a{
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    color: white;
+    text-shadow: 0 0 10px #00ffff;
+}
+</style>
+</head>
+
+<body>
+    <div id="particulas"></div>
+<nav class="menu">
+
+<a href="#">Inicio</a>
+<a href="#ciencia">Ciencia</a>
+<a href="#tecnologia">Tecnología</a>
+<a href="#ia">Inteligencia Artificial</a>
+<a href="#autos">Autos y tecnología</a>
+<a href="#redes">Redes Sociales</a>
+<a href="#educacion">Educación</a>
+<a href="#medioambiente">Medio ambiente</a>
+<a href="#futuro">Futuro</a>
+<a href="#medicina">Medicina</a>
+<a href="#futbol">Fútbol</a>
+</nav>
+<div class="contenedor">
+
+<h1>La ciencia e innovación tecnológica</h1>
+
+<hr>
+
+<p>
+La ciencia y la tecnología son dos pilares fundamentales del desarrollo humano. 
+Desde los primeros descubrimientos hasta las innovaciones actuales, ambas áreas 
+han permitido comprender el universo y mejorar la calidad de vida de las personas.
+</p>
+
+<p>
+La ciencia busca explicar los fenómenos naturales mediante la observación y la 
+experimentación, mientras que la tecnología aplica esos conocimientos para 
+crear herramientas y soluciones que faciliten la vida cotidiana.
+</p>
+ve a <a href="ciencia.html">la tecnologia</a>.
+<hr>
+
+<h2 id="ciencia"><i>¿Qué es la ciencia?</i></h2>
+
+<p>
+La ciencia es el conjunto de conocimientos organizados que se obtienen mediante 
+la observación, la experimentación y el razonamiento lógico. Su objetivo es 
+comprender cómo funciona el mundo y explicar los fenómenos naturales y sociales.
+</p>
+
+<h3>Características de la ciencia</h3>
+
+<p>• Es objetiva y se basa en hechos verificables.</p>
+<p>• Utiliza el método científico.</p>
+<p>• Sus resultados pueden comprobarse.</p>
+<p>• Está en constante evolución.</p>
+<p>• Genera nuevas teorías y conocimientos.</p>
+
+<img src="https://1.bp.blogspot.com/-lVCA6eGUQ0A/YFUM_B2ge5I/AAAAAAAAAC8/wjPEB0TmB2QSdgQD8-QwskuNHRFs7rq8ACLcBGAsYHQ/s2526/Blog-Metodo-cientifico.jpg">
+<h2>Áreas de la ciencia</h2>
+
+<table>
+
+<tr>
+<th scope="col">Área</th>
+<th scope="col">Descripción</th>
+<th scope="col">Ejemplo</th>
+</tr>
+
+<tr>
+<td>Física</td>
+<td>Estudia la materia, energía y movimiento.</td>
+<td>Gravedad, electricidad.</td>
+</tr>
+
+<tr>
+<td>Química</td>
+<td>Analiza la composición de las sustancias.</td>
+<td>Reacciones químicas.</td>
+</tr>
+
+<tr>
+<td>Biología</td>
+<td>Estudia los seres vivos.</td>
+<td>Genética, evolución.</td>
+</tr>
+
+<tr>
+<td>Astronomía</td>
+<td>Investiga el universo y los planetas.</td>
+<td>Estrellas y galaxias.</td>
+</tr>
+
+</table>
+<h3>El método científico</h3>
+
+<p>
+El método científico es el proceso que utilizan los científicos para investigar 
+y obtener conocimiento confiable.
+</p>
+
+<p>1. Observación del fenómeno.</p>
+<p>2. Planteamiento de preguntas.</p>
+<p>3. Formulación de hipótesis.</p>
+<p>4. Experimentación.</p>
+<p>5. Análisis de resultados.</p>
+<p>6. Conclusiones.</p>
+
+<hr>
+
+<h2>Historia de la ciencia</h2>
+
+<p>
+La ciencia ha evolucionado a lo largo de la historia. Desde la antigüedad, 
+civilizaciones como los griegos, egipcios y babilonios desarrollaron conocimientos 
+en astronomía, medicina y matemáticas.
+</p>
+
+<p>
+Durante la Edad Media, la ciencia avanzó lentamente, pero en el Renacimiento 
+se produjo una revolución científica que cambió la forma de entender el mundo.
+</p>
+
+<p>
+En los siglos posteriores surgieron grandes descubrimientos en física, química, 
+biología y medicina que sentaron las bases de la ciencia moderna.
+</p>
+
+<hr>
+
+<h2 id="tecnologia"><i>¿Qué es la Tecnología?</i></h2>
+
+<p>
+La tecnología es el conjunto de conocimientos, técnicas y herramientas que 
+utiliza el ser humano para resolver problemas y satisfacer necesidades.
+</p>
+
+<h3>Origen de la tecnología</h3>
+
+<p>
+Desde la prehistoria, el ser humano ha creado herramientas para sobrevivir. 
+Las primeras tecnologías fueron simples instrumentos de piedra, pero con el 
+tiempo evolucionaron hasta convertirse en máquinas complejas y sistemas digitales.
+</p>
+
+<h3>Tipos de tecnología</h3>
+
+<p><b>Tecnología dura:</b> relacionada con máquinas y dispositivos.</p>
+<p><b>Tecnología blanda:</b> relacionada con software y procesos.</p>
+<p><b>Tecnología flexible:</b> puede adaptarse a diferentes usos.</p>
+<p><b>Tecnología fija:</b> diseñada para un propósito específico.</p>
+
+<img src="https://tse3.mm.bing.net/th/id/OIP.k6yPC9C6N9yk1zmQpTctLQHaEO?rs=1&pid=ImgDetMain&o=7&rm=3">
+<h2>Tipos de tecnología</h2>
+
+<table>
+
+<tr>
+<th scope="col">Tipo</th>
+<th scope="col">Características</th>
+<th scope="col">Ejemplo</th>
+</tr>
+
+<tr>
+<td>Tecnología dura</td>
+<td>Relacionada con máquinas y dispositivos.</td>
+<td>Computadoras</td>
+</tr>
+
+<tr>
+<td>Tecnología blanda</td>
+<td>Relacionada con software o métodos.</td>
+<td>Programas informáticos</td>
+</tr>
+
+<tr>
+<td>Tecnología flexible</td>
+<td>Puede utilizarse en diferentes áreas.</td>
+<td>Internet</td>
+</tr>
+
+<tr>
+<td>Tecnología fija</td>
+<td>Diseñada para un solo uso.</td>
+<td>Máquinas industriales</td>
+</tr>
+
+</table>
+<hr>
+
+<h2>Importancia de la tecnología</h2>
+
+<p>
+La tecnología tiene un papel fundamental en el desarrollo de las sociedades. 
+Permite mejorar los procesos productivos, facilitar la comunicación y 
+acceder a información de manera rápida.
+</p>
+
+<p>Algunos beneficios importantes son:</p>
+
+<p>• Mejora la calidad de vida.</p>
+<p>• Facilita la comunicación global.</p>
+<p>• Impulsa el desarrollo económico.</p>
+<p>• Permite avances en medicina.</p>
+<p>• Mejora la educación mediante herramientas digitales.</p>
+
+<hr>
+
+<h2>Ventajas y desventajas de la tecnología</h2>
+
+<h3>Ventajas</h3>
+
+<p>• Acceso rápido a la información.</p>
+<p>• Avances médicos.</p>
+<p>• Automatización de procesos.</p>
+<p>• Comunicación instantánea.</p>
+
+<h3>Desventajas</h3>
+
+<p>• Dependencia tecnológica.</p>
+<p>• Impacto ambiental.</p>
+<p>• Posible pérdida de empleos.</p>
+<p>• Riesgos de privacidad digital.</p>
+
+<hr>
+
+<h2 id="ia"><i>🤖 Inteligencia Artificial</i></h2>
+
+<p>
+La Inteligencia Artificial (IA) es una de las tecnologías más avanzadas de la 
+actualidad. Consiste en sistemas informáticos capaces de realizar tareas que 
+normalmente requieren inteligencia humana.
+</p>
+
+<h3>Aplicaciones de la IA</h3>
+
+<p>• Medicina: diagnóstico asistido por computadora.</p>
+<p>• Educación: sistemas de aprendizaje inteligente.</p>
+<p>• Transporte: vehículos autónomos.</p>
+<p>• Industria: robots automatizados.</p>
+<p>• Comunicación: asistentes virtuales.</p>
+
+<img src="https://tse3.mm.bing.net/th/id/OIP.LT-AL85NivhYJRGng5om8gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+
+<hr>
+
+<h2 id="autos"><i>🚗 Influencia de la ciencia y la tecnología en los automóviles</i></h2>
+
+<p>
+En el futuro, la ciencia y la tecnología continuarán transformando el mundo. 
+Se espera que surjan avances importantes en áreas como la inteligencia artificial, 
+la biotecnología, la exploración espacial y la energía renovable.
+</p>
+
+<p>
+Estas innovaciones permitirán enfrentar desafíos globales como el cambio climático, 
+las enfermedades y la escasez de recursos naturales.
+</p>
+
+<p>
+Por ello, es fundamental que la ciencia y la tecnología se desarrollen de forma 
+responsable y sostenible para beneficiar a toda la humanidad.
+</p>
+<h2>Avances tecnológicos en automóviles</h2>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Función</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>Frenos ABS</td>
+<td>Evitan que las ruedas se bloqueen.</td>
+<td>Mayor seguridad.</td>
+</tr>
+
+<tr>
+<td>GPS</td>
+<td>Sistema de navegación.</td>
+<td>Ubicación y rutas.</td>
+</tr>
+
+<tr>
+<td>Autos eléctricos</td>
+<td>Funcionan con baterías.</td>
+<td>Menos contaminación.</td>
+</tr>
+
+<tr>
+<td>Conducción autónoma</td>
+<td>Uso de inteligencia artificial.</td>
+<td>Menos accidentes.</td>
+</tr>
+
+</table>
+<hr>
+
+<p>
+Para más información visita:
+<a href="https://concepto.de/ciencia/" target="_blank">Concepto de ciencia</a>
+</p>
+
+<p>
+También puedes consultar:
+<a href="https://concepto.de/tecnologia/" target="_blank">Concepto de tecnología</a>
+</p>
+<hr>
+
+<h2><i>🚗 Influencia de la ciencia y la tecnología en los automóviles</i></h2>
+
+<p>
+La ciencia y la tecnología han tenido un impacto muy importante en el desarrollo
+de los automóviles. Desde los primeros vehículos hasta los carros modernos,
+los avances científicos han permitido mejorar la seguridad, la velocidad,
+la eficiencia y el cuidado del medio ambiente.
+</p>
+
+<h3>Historia del desarrollo automotriz</h3>
+
+<p>
+Los primeros automóviles fueron creados a finales del siglo XIX gracias al
+desarrollo del motor de combustión interna. Con el paso de los años,
+los ingenieros comenzaron a aplicar nuevos conocimientos científicos
+para mejorar el rendimiento de los vehículos.
+</p>
+
+<h3>Avances tecnológicos en los carros</h3>
+
+<p>• Motores más eficientes que consumen menos combustible.</p>
+<p>• Sistemas de frenos ABS para evitar accidentes.</p>
+<p>• Sensores y cámaras que ayudan al conductor.</p>
+<p>• Sistemas de navegación GPS.</p>
+<p>• Conectividad con teléfonos y computadoras.</p>
+
+<h3>Carros eléctricos</h3>
+
+<p>
+Actualmente, la ciencia está desarrollando automóviles eléctricos que
+funcionan con baterías en lugar de gasolina. Esto ayuda a reducir la
+contaminación ambiental y contribuye a un transporte más sostenible.
+</p>
+
+<p>
+También se están desarrollando vehículos autónomos que utilizan
+inteligencia artificial para conducir sin intervención humana.
+</p>
+
+<p>
+<img 
+src="https://th.bing.com/th/id/OIP.xRHM4eyRgx6YYOP-J5wGMQAAAA?w=228&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+height="200"
+
+onmouseover="this.src='https://th.bing.com/th/id/OIP.xRHM4eyRgx6YYOP-J5wGMQAAAA?w=228&h=180&c=7&r=0&o=7&pid=1.7&rm=3';"
+
+onmouseout="this.src='data:image/webp;base64,UklGRtgcAABXRUJQVlA4IMwcAACQdACdASpCAbUAPp1InEqlpCKzKLfKQmATiWNudFwJOl3VhPh141PWuaP8V3uvTxuJv7F6I/OK9LP+Z35beop+P8++7+WnfX+M8FOy9/h+B/ALxQ7XLe/936DXtt959CSaJ9X6gHCL/jv+p7AH6d9Yn/Q8pH7d/u/YR/Yf06PZp+5/sc/t3//zHOLdfuYxltC4KrQTj3hVFK//i2i5LW5ugOhTwgKd0F8SKmqBI5nCFQG4DNSn59MUmfNpEyVn2mG90OgpVoSZhQ32wgTDyZHKoW96MT+adtxA/4yeZgwT0e/+t9igNqO+Vr/+Y+1vul6WNW1/2TWHbonzruA3c2ZYeRZuhjClYdALj6uecj2+pL/7UW9Oa7AOFepnYaeAn7zj9UbrE6yPK8XBXAQeRlZTPofvwXl4ivSU11BuL6yFmHjtFRZlep4Byn2m1P9IXd0pPBRXfcm6N8SXBVv2h1H1v6/3Ul57rJCEVE31S///pRM0/UyzLcY9hMJHKPJ1KQEnQaMouMB+VUjsfl/NiW/i5YCKXyWmuHuMUQkKetXmTRLKNBWCtrIoWE3bNXSdvqvehWGaWEgJGD6Lny5D9m3srFjJzK3yO/UPLYlvsD8QzCe0/4eoDBTeGxR6trnzNRgG47QXx4PRdYJVt7ad1lUEEy98seKJ422m17rN5HgwUUREvY9Jzp3CheU+ZIGwE/Nq2e7YLGHT19OLKq/GRgJT2pXtElZDALG8ltYG8zg+B3Z8sJTA27chAcitHRu2HKQYOvBwYcnvu4p+6y7eNMhySaHGS3UFL4dDD8DCXLidCXgyLPwkHvXU2oXySQWfHVQcoIT31bdK8IyEijtR70X5NhNjtRZ19FEQIJkMcBzhfl1DBaTj7ftelTx8bXe28EIVymHeWiR0g65g77dWSY4jc+KwjqdN9SdlBAUOg+XgmN4+epfMubxEgl5osjgb0dXiI3TTRrEzhzjxNQPMfVK7Cj4J7sALnIwX3XoWsy/LrCEg8C+hcfc1eGtpq1Sa2UOs+2WblaKzdah1jZfdO05JVA92soqE7xOjUKV7Kq2/SQSRcC7lgxqCgUJwcvd8VS2dvzzf/pAuXD+dFuSDj6aGvg7Pz/uNEK60vhuVVqNtSMLtbLAJbC/EHYVL8VDWkPxX6546r1a5gJ4ol3vXtpdjPlfVXaQ37NOm8+TKNpDiDwsY0SGX/B94Ppi9Rd/siUtloSikMug5D0ycbYKLsoHoqtxe87ZnywuPfLErwAD++5zOZgXUAAHGj/IKontsaYwewElM6AAJLk1L4CGjv1dun3ZCLxnc/ST9SbdusTQdzAvJQFHfE5f9MpLTgZntj/uZy4JKwZfvdPkOsg5tyyiTVRnZlpFKHSrY74QwZnQlWp+VgSycSUK6CFdH96PPLVlqGSDoZCM9AgR+WJSdExtsaV6HAqsDxI156KMUBqjdnp2hLhwUy92z1k7Fusn7Y5uBSw4wjkIK3oLGhjvlCkula35PIzcIDArkLtLsAKRATLpHIIqgjIckRYIRPPiXnw9xaq/n8KIZzfFkrNM/FlSDfWo0qZTUTbKsB1PHBwJtI7VeuHKIbvgv4P3hht/j8jSdut89kuaBJHRG1UA5628ynUoumXYnrIBZmjsrse4i2tugcWBiNH5lNlH3hZ+cVVowAyNDXR+jtNqd8qKlV6rHDvLZTPipChPRsad3TKHMY1b+g+u/zmDveG4KqrnaKcb8AVjMX8xKaKC0+CrvXYFOFsSsdTuUDuY4RdSDpGRP5uF/jJSfQCkPxuPieQWYfYf0jmyM0wCfENsytt2oc9UDaUD0+rnTJ0jNMa2zXwGzniPahT62zwzMNyr6HRJG3S89iD/Tec9u7ZdE3N7Cq+HP3Xkpi1txeAVF55t5Jp4+PzmywkQ5dPV+mIgb0Gw+96Azki2A/F/pVPpqW/+d18jbBSX5TfcjZqAG+tThVnB8FWG0/XR4NyaqguegZx/mcP1jaYQbZzCv8ZyNLiSKrV+5870V4r3g3xsd3gIN0ksOlHT4NFLJfKkZLBo9ApR6r3GlZ+ipHeU6KqbGdJeH2mmIIwhWqTTmzy3QfHuKxw1wmIyvTEJuqNo7qKIyaLFY//TedShGXQMAbieKX+S0aRliwGAMwG7mM616mJK/+vfJvfFWeprjUILW60uYeroF6Pjl/6R1u9KbZytSNaGDyLEJb3ThAj9sK1Ygml0ieflNRTc1gRJDY3kTj2pEdI0R05Hmk/xH90Xw1jFXU3XqsYqv33eocKHDGt7yrL/mTitMQpOBehAlExBsnxDmSiGwDt6KFPu2ty/o09454PERRZdIoW2WjSl0J8iQJB/ec0idj6Y3G8voJupbpRU/VNU7s9P9oP5JAzvoP7iXFdXv717ZmmYtWyMeo/IvFGjdw5Zm6MU2bIKjkW0mH0/PpqitVoxB5zYCmCMdl+7x9hmb3peePvuF/JGWdnnYw3ikXP3bU02Y7jW9+m+iPEtZqn4kxa3J8ZwB8ZqXrqOWXltJdrYhRkWrRdTMeqyIcUKcHFZRMFdtFN3DpFILX1qOcPJyJyvFw0eV1fDNifhsM4FUF9akFMWveinuAj8aSe7GIWzSf13IG28JTYFkONK8e4CjFisP4ADzLdL0W5A7u+O5btSbU6OoCP7HYMhqomxKmokzxR5To0akgzIHXt8peQ1bJZyiEwR1gxnl5wWcRdGR9w8Av4FzKJ6cVlviHpeKzvJXldmmLPOZL6eaGBtngU7eQPexhbz93hux3Qj9N1qNgpTNE3edqq+bCPkce9l0QUcuRSjdJOg1LHBl7u4DSO50vIy1MmDnC8jSB+1JCp2+2OfFy0mqGgFDAPnoOjwDIJ4N1WY/RzOmID7olGlPqG5MBIL057l8mZNyFW/SC7saWNc076XevQn2Rx8Dc+fTNUjB7Z9AwooYw/2mFD1qIfI16cnbQsaRaqQKeS70Xa6+RCn5udTlatMsFl3xRRAL5bBF7rCTwyr6gibKs6FGG/IW3ZC6tg4R/RQWWVsFpmJFjRHBROShoAt2AFag5BQiCVr5DtbKAq7RjvqrTNhkGPSLL9Tn+Hu6u6d424GWoWLQfJo3NehdX/qUcyaiE1nwnOctXnKvC71iUgEqY3TQ8a60D1X0vXzQiHgnaV8SCjBIEfG53uB5sz8nsx8qxL7mAUO3mUF9gzUwIytO854h5pub9qNksvjONa6RCwhryu5z3Z/y0Qvs7XBlr6HRrglAGh8ce/NjzvgiQaX7lAwHnJugFQmFDMpMtsGnlLU0Ad949eCmdB/gTWeXKxYrTrWesBfofddC3kNusc3007/z4Sk7Nl7IPVtiJMjz2xWwd3lMngZE1zV2Ul/Z2skw21qch3APYKed244L2clKl1jFm+K/jeJlwBot5HfZcaevj1r/h5Al4Y1rM+uL/vxzAieJcg4joTQ+t+bDosa1Bsaq0YZ8PUYtMtTSjsjXLob/DzdQ8jy3m38gJFeJzImqt1ZiinYsz9dbYzmBPYZVm7+VPI4Z6AirFKuyHzlrzXZLyG/QNlK4VpDwXUlw3sFe7u6e+cImwF+HH5EDKPK3O4PUXnscXHXK5D6jitDT19uA8hINOCItVqCrqjLL/Xqlz6nGuvLpTmtM8rzGhnAr+GiVSHtZ/jhuNYwwhqM950CeW9FTPSP1rNpgKt5GQwsVOEDJ7U2zoPYtHpSFpRAEcvdi1Es4IpidgE/7Jl7ocZUCfmzcmXTh1UyNQLFgNhv9yX/sPJ+r1NwK7Yi4pnAiESYoIfaiXCDunV6SJp7fDecIpDe1+E95pWMZvuwKiky5DItDckrTyehgFRC8bAJ1PiSLecP94xeDalF8cnR/6r4+lD5bho3IeIo3MTpQl9TYqL1aUrLRzp8qhKOB8qJLd00NyGyS2UdURsn3lOEvIk46mt3ky6jKHFPEq1J7M+Xda9Nbj9m+79hdxxx59Ix2cB2dWmo164e/pdsFVJHiFOw7FiQPgI3hLVOFoex/e5JztNdjPnvKA96Rk+nywK/VNxIGnmy+/cTB0mZQ43+rJR5p+z1BTDFyctOXFJoisT6xmBJcD9cY8Ki7NktAkNHXRI3FcGFxPiCF59GSPiPySyVOoHkto4QMzbdtVR21Ea52qCammrrOy23Egx9Ik9OgwcCF1jX6w3vcVYZN6F05RHib/rv9sSmp7g/mH9IsCqhXxp46a5y2yAAcHOxK/WdrTiK/P8I/M55b5pwGP4gQB4G1eHzOvIb5bXTXIL9FR4+MQ0+3OuRL9/CdMrXoTlpiqw/2cDlTtCkd+Wn1Io/fDC5KEAXzLQAWM6tqR3R8jFY+G9h+ostQmfiqxEizCY07MhYuQ/Z1xijrQukjoxfyCPKJyVXo2Ien2jIF2gM0cuUch+g/WQTrmrpgk6Y6F7M3+WMr3swuZF39lJII9HV+1iKVMSE9yo2AqXXkWZV1s50RbU0o2mnWS8hHn11mOvjtdt1VYtdkGJQGT8fpJG0t0iSSXnntw83c2Nqj7JVuIBnwcMuRVa+dL6k3yaKszSHjniXUHFJ7falcNQ4ytJqna5wsdN5CBKxgvmINkmkyhvfMej5hjNawe+wuGgnvkwpFC2JQ0z16VH+uibiU3mPC7elBhY3C117WQg+24uaHR7LnooJS6b5hNFTenqMLQuJojmRknzbZjB6QV4lgPLE9dPajdknipOOrZtRHIw2J+p08KGvTQAPNQmymuM6R/49dFfl3dtcMxjnytugz9+HTIRoIrj6WMtBKG/P6J4jD42zdbRfhp+jSZX7ugomOP9MjKhLvHm37TOs5hw/mC0SVVdg1Z4L4N2uEp0usn4hTEHwBr0IuqoAunk6EpPRLn20gauL+l9B+6Ug2R97XnemKgxVZmIEAjvTa1MXueM+OPfWKfD554KLhSvXG+G+kNXB2670XOo3xx5SR6hFdY0oQkK4rOka6sN5rodyKb/FvNSHxWvLVOlQmWrKeMVNQSixuxhvxXKtjnSsYz/L6PqpPsj1eggIfBa6zWpVQetPiLusfmjVrMJ+krOLH/QN4edTEsIshyYI8av4ySz9H+9zijIeOtKmdp0H0Mg7tE+AK9uH9tMW/09sE8t4RMb+Eh23qKAaU+6DVJCCizfGp4wLeAHg7BzAmzItwGMeAtwpQhqODh1bsOTjfMqcMgaRyn6VyDzs2byYFF2Hl0TDPonkSqSQcBGDzCXYRr+nlwxdkPsLzLsXoQFfqaty6Ywp2CHImsi7Vdhn710lXMc8J/wiF0fSEJIbQAkHmrVRCaMPQ98Bvp4LM81HCyTIdOkClykeRBzu5n+c0VBNhljuGuSkQYpcehfBDQVB1oXCsuGXH65aUoBaWMwepeaJ5ZHmVDCx9InuWWqer0nX11GSj/dr5G3uPOv69sKV3A1rCMzCdbw3oQN9k6WgD+52UWGzIXidFND36vpd1kQkww4Ztw9fVKI7a3rJTGQ6eCZpnrGJwIPPyCaSuDg99nlBCtIMIUfZ49zWaRbFKu6Wls4mMJJyaR3OcHe3u4PgjXAMAgfPTQ0o+cqgz6NRkxeOTC1+s3CsOd0nzaogoGRZEd5m/Ke2B4eyIyeTdKqi0JqRafiwdLCPlnbqDNL5A6LvN3RevrJ1TD2f54l3W5Sx+Jj3dndn/Dh70ojidqVy7PP0P9Guat88E2IyNkawKjnmM9yxX+9eO1B0JP3v6e/Pr69/E1Bpiy16OX+2mlIShM5iBNRXEvb7mnMqyb71w6e/WW9DGpQyrZXaMlMY7bQP+Q1/vHg0zAM/mRQTGyvq7Xyi4zHMWqbnDIkikUzXXIW398iiKcl6+8AC5S2oyIBbiJZW8gB5bwHLw9iM/Fs/uzYagsOddnfkSB6EDiNZmZFKGHHwQOrAUxb8ut1PVnsGIyKrbw45eDl1AajMHUKFUBILjcl6u+qUvhdQ2SoINkQH+9Gr435i4TOjwAv2SMrsrKMJpw55A+gSlxhQhzZIfUYBpNKxxQEYWmZ/vM4rCYo0WWxls6yeuAA4POqRKFn1v5YT485PV7vf7q80Ak3LztzsNpbOJteakDD7GFgK3oNgbIsYbDgvaXC34CsnT9XXwcM3Kxc9CduXkLVDfFXfJo0XacQ0I3J4qDDIAdxPwKh5jMtERMQzS09ms33tPTzuDiWAgOr7PDS5Iw92FQHMqoO0Q0QgnLMCVkW9pdiM+khPYF6+SSQaC8xRMfQdaGf4TkP95Y2MpR+AzV5BuRS1ATqbw6nIpojSynI3QnS/sg6VI+f/LrquhMIw2luUuTQcB7VYFgdagcQiIJYHK6i2ejM5P9SeroDqJ1oVllZRWQuAeMjRqFRwajrgiOtf4oGn5fnLAbFEQtqPg9x/WAXnrAY8oXwV7WyymstkX2fYwWaYzfHyMnteDNqqYGVz/GAdEoHOf0l9HoMacHCmZFhWxccogneZADA0sB2fXbi1MYIXvCQZr/+Hpm0A4Y3mIjtxVcqxjggWpfRDTDbtOzCwQ+qYPPfBvLrjnnfoCLX5VXe8G8++K+DwcxHN54e7M1h5GIbIhDxXAFnxHV7LjfhFIEUe2DXSZiglPhdLjzPOty4nn3CmbfZuhwealfFN6bh18EE7WrPPvkPey62o45E8wTs2aIddJrn0eelkUsodmtN8h6cbUoHoPptBqNYfcthcaMzBA0pzHuoiIRm0YJZT60A8pb5WXai4oTocIo5mo98+hT6ImHbEXLKvkHSkjyYjj98nbNpFda4BNk3r+EKNW3mSFkzflj+gotrE9KB/xjDfI1KP7YLVPzsvCAhCp+z3r/fCr5iMbDh9Gq465upsjH+Sj5EI/N8Q6Qx/A3U5x5Db7yXcjJUDe5qEiTsgH2Nx7a6bKIBffD5+of0uEoSRmqX2IS3MBj3+SyzmLRA/20jXneyWsWVcl2R2PSlywr5JBDC01eNEq2PRbPTUIV3p+VCbLM6bxuRM5358IJ1lRu1p4mP9qIwKniCI8y2uPT0wIYJHvfJRMPq+rS0OcS2JeoLovgqKBCARWBT56nqb5UbaRjyYZtkAlMWTgakXjAny9DiPpuFVWUL70El4st8U4JN/MM7FReq3n2cPbWVxJPp7zZ7AS8sBaonYiaEmV8HLFf7+RyGmTBP9M/S3NW/w+qPGGozSE+cI30wt9JptvEIcuDzJOst9iQYhfjCoCUWkhWjZ14vjt8bJPvtB7AJyQHe2CzyafPYtJFTCEJWmCVDl/mfWFo8MK5MokbGF7R63Z3zlJGXvljUu/xXM4bIllnyDJ8uoPx6MCgLeLS+j/lo14pYynp9AMkoQn52gJeZvM7Mt5nBcfuZ0Z1ZDNvy74ssyBftWAamwSvv99vVqICmEw+jHnbCySwpLzXVDmmi24ItLVukr/xvHP6BmmTjVoHNNCCvTCuZeTExWwcANReDYW05hVmZVpP5PqYNXAso0NsRw/DUqkJFCJUHlUYzALpev6KNDw8d7/t2DqZondfqDH3+D8mDAdBAP/A5LdAOg1rJBx47DpXIlhX3Ecyjg7Bh3j9OD5hfDP70Ip2HexBcysSHHOSWSQZQGE1qApt4Hw1adCyYNvWVDyxhRFxGCBHoBJK9T6f6j7eEoJo/hMMVTJAY/OxD8a9TSma7kTqmtcidXdCqd3+rCtoHf6nGD+FMU2Chj2/f8c/6hYvoWxIXZV9xdJhpucS80pGcE5Tbiaw0DOz+oydfFVpxWVPnDJjUCUIPSxXVufdaNC20o6ZUsaUfgBBUYy5UF1LxG9T4vQVOXmjD5qaR+dPvWOCtCL0GW/lNRvLWGt3h/nnXo97+3HMV+KevnfpDCfxRXR77ZBW8Xt2mn7WjWO8lNoWr96aOyQfMVQU37XA0S09s2H58bqUUUnE4wSjP6kLxpKdyWn5yrO7h7l9bGSilK7zNqI+E7BjAt5Rk+LP0tco8cQZFlUtLrQQpHwMwzSpNJ0S6tgn5xFqXbkIp+vIY3CsYBmCiG52Ril/pNrMr+9wGs+mY0jLbF8/OuXsbOiHKaToUsoDmyNEI1+XQH3Xbebt1ZtnyjZlS/vbn3IJFi31kX1MixBARLn/tC0m46u5pzK4Ig2xVkEXRUfRqL3NFfz1hE18i7GYhgJ6IyqAu3IL7PZVJ/m6vGEntdY9b96DpJarpoTBUX7atkcd5Masg3XQSxsvOR8a44EngZ1dcY1LhtBuDelcM9N+4Zsb6Z4DSdZUG1sAPMPLPJYC4wE2zTlphf9zHEBhB5pi2g68Fju2f+8kvz8KJys4frli8pF5l42WILXR1+LyvolB7+9QbI6uNa+oIzb2sYcBqZ8j+fA7CtL49egWs3k+GlTYhag6tKjbxMjRNaH4pbYFtbYfbQAa4PkVDYKxMPVu1fmddRduLCS6ABIW95Xc+DUFo1GlKA57Y7uaVua/7u2PBa/KR3zA77oDvl2mNuvoWBDUhXJCCXZIx6afkpT1FIG2ELkMKzscLZspEvSH8ZCXwCprYLvq5xA6BxYT5+V3fyFW/ABDWtVyo4gb91x9bTsxWRbjrjbp/Us35hHn3Ba8QFtLxmNCLCarxBtb+ne7cW6ih/8efSA01kwVMIr3nkff0gVYW9YXA/CB15AobrfwRdemnksVY+n/X7276l+AcctQmnQmEcbRG0lj9/pft3qMTQXHTaDGuxM/clIn6R0yJnBk/Z8x1UWLUs95Pv+69MT8E+yi58nuF95n6xdukOROSzOY0oPf29MphXfYS79FfBaadlEfP8sb4o9C3Ji+IywdxnuMq0+9DfKDoqpIIoSCJBiwLR/Gw5LgfQVe/cx/9sKExLdxXsLq2iYmH/rbtDafqPWRV5WWQFIBGfDbhZvkkZYof0Bg/iUsHQeDac2XC0Y76oEb/uQLEJBsHZmROGUXu0Dc1sug43Wl0p/nuFS3d1X6XWWDDGh1pKg81dep82lXoytFJHc1r2DUsbrUDhKiwZnuKxKfmwAuLjl5GCo81K3hA+4J/+VG9u9Dn97tzMyUJ1MvXsOz23qswALpX8cRUmyqFhaUDdp/53V8UJ7yZBwkoPD8kSy7ycyw5zAOGRevrF7TJLG8vMOmSbHY3p3tJQC311HFrc9ndHGGZHpEIn+J9DBkKcXGrpBHMU6AGQSyw0MCGEhofQpG/YUzXFFLnvLKQ1qGjASrbN7fXqmO3x1RZ5V8FdiV+EcE6sIbD1IaM+OGXrIUYTbdxrgZ1Ze3a664nCvxWqUQ0fhnqjjJqYD+AP5GBVbjo4D/6Acxmuapmlj2KusX07E6wRLbQUlusoXulKXD6FPJjuU2vXpzgj+w6K0zM5kZHQJAUb3iCpNgff3QoMco3dUmSrQ3XpA1AsR8enhnvmQYfxLuS3jz4uiIo9ZynnaRtO+cGfLW3TSfgZEkBokCn8Hwhg7bwO8qhY2FRSh1s8tPwSeXgzo7T+iTkXbc8h61wljFlxLBhKMdxKgGqOcFCgMzGeu3XwaW0ZcoYW2rNqwD3zgHt84MIU1EBge5kJhBi2vpUVtfCSHUaGNnxnQABbEO6uZbOXpaCY8NLulIc68tT/jUJxxDebHLKQLA6qVaMkZkn4Qtrf6tYV1zVqXkoardnmyLRoC/xf6CtkMLpgWH+MstJV4hal6O4iHF1UCyUOnFCMoVwuGCOpJeBgWfvDbIuwA6N1r8MBZcsl3NBRJNOhvW7oxQ/q4vbUJkvLQ0tReOeOFYnS81gLrstCYgr7rmUBMHIDUsSh5Gnl6v4fRGF3lxjpFUtckayRlN2jBxgVYXb/dEuczd5r1/ePGCtir7F8yCjjpCqXHTP7geNmCysnuq+896N4ncCsa3w4+ECPN5Tcith0O8TiRGnHGSb2u8pQSRMAAAAAA';"
+
+alt="Auto con tecnología">
+</p>
+<hr>
+<hr>
+
+<h2 id="redes"><i>🌐 Desarrollo de la ciencia y la tecnología en las redes sociales</i></h2>
+<p>
+Las redes sociales son uno de los avances más importantes de la ciencia y la tecnología
+en la actualidad. Gracias al desarrollo de internet, la programación y la inteligencia artificial,
+millones de personas pueden comunicarse, compartir información y acceder a contenidos
+en tiempo real desde cualquier parte del mundo.
+</p>
+
+<p>
+Plataformas como Facebook, Instagram, TikTok y X (Twitter) han revolucionado
+la forma en que las personas interactúan, trabajan y aprenden.
+</p>
+
+<h3>📌 Evolución de las redes sociales</h3>
+
+<p>
+Las redes sociales surgieron a finales del siglo XX, pero su crecimiento
+aumentó rápidamente con el desarrollo de los teléfonos inteligentes.
+Hoy en día forman parte de la vida cotidiana de millones de personas.
+</p>
+
+<h3>🔬 Tecnologías utilizadas</h3>
+
+<p>• Inteligencia Artificial para recomendaciones.</p>
+<p>• Algoritmos que organizan el contenido.</p>
+<p>• Big Data para analizar información de usuarios.</p>
+<p>• Aplicaciones móviles para acceso rápido.</p>
+
+<hr>
+
+<h3>🖱️ Ejemplo de Rollover en redes sociales</h3>
+
+<p>Pasa el cursor sobre la imagen para ver el cambio:</p>
+
+<p>
+<img 
+src="https://tse3.mm.bing.net/th/id/OIP.hmN957zei2bVVwP6UW2-twHaDt?rs=1&pid=ImgDetMain&o=7&rm=3"
+height="220"
+
+onmouseover="this.src='https://tse2.mm.bing.net/th/id/OIP.S8VnY-KLXo7CH9SE9cM3aQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3';"
+
+onmouseout="this.src='https://tse3.mm.bing.net/th/id/OIP.hmN957zei2bVVwP6UW2-twHaDt?rs=1&pid=ImgDetMain&o=7&rm=3';"
+
+alt="Redes sociales cambio">
+</p>
+
+<hr>
+
+<h3>📊 Tabla: Tecnología en redes sociales</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Uso</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>Inteligencia Artificial</td>
+<td>Recomendación de contenido</td>
+<td>Contenido personalizado</td>
+</tr>
+
+<tr>
+<td>Algoritmos</td>
+<td>Organizar publicaciones</td>
+<td>Mejor experiencia</td>
+</tr>
+
+<tr>
+<td>Big Data</td>
+<td>Análisis de usuarios</td>
+<td>Mejora de plataformas</td>
+</tr>
+
+<tr>
+<td>Apps móviles</td>
+<td>Acceso desde celulares</td>
+<td>Comunicación inmediata</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h3>🌍 Impacto en la sociedad</h3>
+
+<p>
+Las redes sociales han permitido difundir información científica y tecnológica
+de manera rápida, facilitando el aprendizaje y la comunicación global.
+</p>
+
+<p>
+Sin embargo, también generan problemas como la desinformación,
+la adicción y riesgos en la privacidad de los datos.
+</p>
+<hr>
+
+<h2 id="educacion"><i>📚 Impacto de la ciencia y la tecnología en la educación</i></h2>
+
+<p>
+La ciencia y la tecnología han transformado la educación en todo el mundo.
+Gracias a los avances tecnológicos, ahora es posible aprender desde cualquier lugar,
+acceder a información en segundos y utilizar herramientas digitales que facilitan el aprendizaje.
+</p>
+
+<h3>📌 Cambios en la educación</h3>
+
+<p>• Uso de plataformas digitales para clases en línea.</p>
+<p>• Acceso a bibliotecas virtuales.</p>
+<p>• Uso de videos educativos y simuladores.</p>
+<p>• Aprendizaje interactivo con tecnología.</p>
+
+<h3>💻 Herramientas tecnológicas</h3>
+
+<p>Computadoras, tabletas, internet, aplicaciones educativas y plataformas virtuales.</p>
+
+<h3>📊 Tabla: Tecnología en la educación</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Uso</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>Plataformas virtuales</td>
+<td>Clases en línea</td>
+<td>Aprender desde casa</td>
+</tr>
+
+<tr>
+<td>Videos educativos</td>
+<td>Explicar temas</td>
+<td>Mejor comprensión</td>
+</tr>
+
+<tr>
+<td>Aplicaciones</td>
+<td>Practicar ejercicios</td>
+<td>Aprendizaje interactivo</td>
+</tr>
+
+<tr>
+<td>Internet</td>
+<td>Búsqueda de información</td>
+<td>Acceso rápido al conocimiento</td>
+</tr>
+
+</table>
+
+<h3>🌍 Impacto</h3>
+
+<p>
+La tecnología ha permitido que más personas tengan acceso a la educación,
+aunque también existen desafíos como la falta de acceso a internet en algunas regiones.
+</p>
+<hr>
+
+<h2 id="medioambiente"><i>🌱 Tecnología y medio ambiente</i></h2>
+
+<p>
+La ciencia y la tecnología han permitido desarrollar soluciones para cuidar el medio ambiente.
+Actualmente se utilizan energías limpias y tecnologías sostenibles para reducir la contaminación.
+</p>
+
+<h3>📌 Ejemplos</h3>
+
+<p>• Energía solar</p>
+<p>• Energía eólica</p>
+<p>• Autos eléctricos</p>
+<p>• Reciclaje tecnológico</p>
+
+<h3>📊 Tabla: Tecnología ambiental</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Uso</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>Paneles solares</td>
+<td>Generar energía</td>
+<td>Reduce contaminación</td>
+</tr>
+
+<tr>
+<td>Energía eólica</td>
+<td>Electricidad con viento</td>
+<td>Energía limpia</td>
+</tr>
+
+<tr>
+<td>Autos eléctricos</td>
+<td>Transporte</td>
+<td>Menos emisiones</td>
+</tr>
+
+<tr>
+<td>Reciclaje</td>
+<td>Reutilizar materiales</td>
+<td>Menos basura</td>
+</tr>
+
+</table>
+<p>
+<hr>
+
+<h2 id="futuro"><i>🚀 El futuro de la ciencia y la tecnología</i></h2>
+
+<p>
+La tecnología continúa avanzando rápidamente. En el futuro veremos grandes cambios
+en la forma en que vivimos, trabajamos y nos comunicamos.
+</p>
+
+<h3>📌 Innovaciones futuras</h3>
+
+<p>• Inteligencia Artificial avanzada</p>
+<p>• Robots inteligentes</p>
+<p>• Realidad virtual y aumentada</p>
+<p>• Viajes espaciales</p>
+
+<h3>📊 Tabla: Tecnologías del futuro</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Aplicación</th>
+<th scope="col">Impacto</th>
+</tr>
+
+<tr>
+<td>IA avanzada</td>
+<td>Automatización</td>
+<td>Mayor eficiencia</td>
+</tr>
+
+<tr>
+<td>Robótica</td>
+<td>Industria</td>
+<td>Menos trabajo manual</td>
+</tr>
+
+<tr>
+<td>Realidad virtual</td>
+<td>Educación</td>
+<td>Aprendizaje inmersivo</td>
+</tr>
+
+<tr>
+<td>Exploración espacial</td>
+<td>Viajes</td>
+<td>Nuevas oportunidades</td>
+</tr>
+
+</table>
+<p>
+<hr>
+
+<h2 id="medicina"><i>🏥 Ciencia y tecnología en la medicina</i></h2>
+
+<p>
+La tecnología ha revolucionado la medicina, permitiendo diagnósticos más rápidos
+y tratamientos más efectivos.
+</p>
+
+<h3>📌 Avances importantes</h3>
+
+<p>• Equipos médicos modernos</p>
+<p>• Cirugías con robots</p>
+<p>• Vacunas</p>
+<p>• Telemedicina</p>
+
+<h3>📊 Tabla: Tecnología médica</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Uso</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>Rayos X</td>
+<td>Diagnóstico</td>
+<td>Detección rápida</td>
+</tr>
+
+<tr>
+<td>Robots quirúrgicos</td>
+<td>Cirugías</td>
+<td>Mayor precisión</td>
+</tr>
+
+<tr>
+<td>Vacunas</td>
+<td>Prevención</td>
+<td>Menos enfermedades</td>
+</tr>
+
+<tr>
+<td>Telemedicina</td>
+<td>Consultas online</td>
+<td>Acceso a salud</td>
+</tr>
+
+</table>
+<hr>
+
+<h2 id="futbol"><i>⚽ La ciencia y la tecnología en el fútbol</i></h2>
+
+<p>
+La ciencia y la tecnología han transformado el fútbol moderno, mejorando
+la precisión en las decisiones, el rendimiento de los jugadores y la
+experiencia de los espectadores.
+</p>
+
+<h3>📌 Avances tecnológicos en el fútbol</h3>
+
+<p>• Uso del VAR (Video Assistant Referee).</p>
+<p>• Tecnología de línea de gol.</p>
+<p>• Análisis de rendimiento con sensores.</p>
+<p>• Estadísticas en tiempo real.</p>
+
+<img src="https://tse1.mm.bing.net/th/id/OIP.0_oAb-Zd5YJs6kFHH43EPwHaEO?rs=1&pid=ImgDetMain&o=7&rm=3"
+alt="Fútbol moderno"
+height="220">
+
+<h3>🔬 Ciencia en el rendimiento deportivo</h3>
+
+<p>
+La ciencia ayuda a mejorar el rendimiento de los jugadores mediante el
+análisis físico, nutrición, entrenamiento y recuperación.
+</p>
+
+<img src="https://resources.erp.compare/wp-content/uploads/2024/06/sports-best-1536x878.jpeg"
+alt="Entrenamiento de fútbol"
+height="220">
+
+<h3>📊 Tabla: Tecnología en el fútbol</h3>
+
+<table>
+
+<tr>
+<th scope="col">Tecnología</th>
+<th scope="col">Uso</th>
+<th scope="col">Beneficio</th>
+</tr>
+
+<tr>
+<td>VAR</td>
+<td>Revisión de jugadas</td>
+<td>Decisiones más justas</td>
+</tr>
+
+<tr>
+<td>Línea de gol</td>
+<td>Detectar si el balón entra</td>
+<td>Mayor precisión</td>
+</tr>
+
+<tr>
+<td>Sensores GPS</td>
+<td>Medir rendimiento</td>
+<td>Mejor entrenamiento</td>
+</tr>
+
+<tr>
+<td>Análisis de datos</td>
+<td>Estrategias de juego</td>
+<td>Mejor desempeño</td>
+</tr>
+
+</table>
+
+<h3>🌍 Impacto</h3>
+
+<p>
+Gracias a la tecnología, el fútbol es más justo, rápido y emocionante.
+También permite mejorar el nivel de juego y reducir errores arbitrales.
+</p>
+<p>
+Regresar a la <a href="CGC.html">página principal</a>.
+</p>
+
+</div>
+<script>
+
+const contenedor = document.getElementById("particulas");
+
+for(let i=0;i<60;i++){
+
+let p = document.createElement("div");
+
+p.className="punto";
+
+p.style.left=Math.random()*100+"%";
+p.style.animationDuration=(5+Math.random()*10)+"s";
+p.style.animationDelay=Math.random()*5+"s";
+
+contenedor.appendChild(p);
+
+}
+
+</script>
+<a href="#" class="boton-arriba">⬆</a>
+</body>
+</html>
